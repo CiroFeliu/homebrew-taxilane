@@ -1,9 +1,9 @@
 cask "shogunai" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.13.0"
-  sha256 arm:   "0d27c63ab1bcbe59a5f179a630b7b6b883ae4d804ab852cec863f22113b2cba5",
-         intel: "c86bb6b65748a72f93db1270abd7c91abe6e55ea99748afb72dc1113d13e5c50"
+  version "0.14.0"
+  sha256 arm:   "032ecf4ab0322566a421f8cb0fe8ecd7898af749f8b3150e1a0569f90adf7c5b",
+         intel: "89eea964862365869ba14be3e64d395b607badeaf8d9e5f69f047610ee3aada0"
 
   url "https://github.com/LuxionServer/ShogunAi/releases/download/v#{version}/ShogunAi-#{version}-#{arch}.dmg"
   name "ShogunAi"
