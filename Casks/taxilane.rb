@@ -1,9 +1,9 @@
 cask "taxilane" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.0"
-  sha256 arm:   "d892263ea5a1d4242e595131d43ef98975b85f605c512d3b78ab9cf946f99d05",
-         intel: "cadf27e5ca3777b47c826b0e56e5cbbc03fb9c5e7a9d6d1ae4986cfa0932a03a"
+  version "1.4.0"
+  sha256 arm:   "8bda6afd2411d5642b0f247c4c6150a7980709957763163b638cc85284981582",
+         intel: "bebc873579a49176570d85a686a8c4531b2dea7f73295a2d538d5bd7231fb200"
 
   url "https://github.com/CiroFeliu/Taxilane/releases/download/v#{version}/Taxilane-#{version}-#{arch}.dmg"
   name "Taxilane"
